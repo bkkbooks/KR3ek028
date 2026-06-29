@@ -1,0 +1,1569 @@
+canonical_identifier: bkk:krp/KR3ek028/v1
+canonical_location: https://kanripo.org/bkk/KR3ek028/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 彤園醫書·外科
+  identifiers:
+    krp: KR3ek028
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek028.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek028_000.yaml, hash: 'sha256:42014e4309de992a7087f58a9482e37fc422ef90674939029d9e4f61c2326c22'}
+  - {seq: 1, filename: KR3ek028_001.yaml, hash: 'sha256:2db6b92ea0c4b3b97b65d895340bf2593298befbe71efbe03c00d937d615a2c9'}
+  - {seq: 2, filename: KR3ek028_002.yaml, hash: 'sha256:160cf5dcf1d05bd60b1629f021114617639a7c6949889c85bfbfc30e6def15d7'}
+  - {seq: 3, filename: KR3ek028_003.yaml, hash: 'sha256:040c9d85ccc6b75a2005d81e8dcd84a4819757667bbc9643362fca4a2e16bc11'}
+  - {seq: 4, filename: KR3ek028_004.yaml, hash: 'sha256:df0d7cc929da061b40c61c34f3004efbb6eac1f131f64ac10080f458a6e633d7'}
+  - {seq: 5, filename: KR3ek028_005.yaml, hash: 'sha256:4361d1d79bdd47a138a5e6536c4f60bd59e62c2c9f08e920a4135999f0bc2a23'}
+  - {seq: 6, filename: KR3ek028_006.yaml, hash: 'sha256:4866b0c72c7cfb45283319fb6462688003bb674f0b0434887ab11ecb87f0885b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ek028_000.markers.yaml, hash: 'sha256:bb1fc1f8141a42b1afbd5884737996b530aa0ce81e0307e903a61b9b00054d7a'}
+  - {seq: 1, role: markers, filename: assets/KR3ek028_001.markers.yaml, hash: 'sha256:e64cc6372047f041820f8e9e6546ec0769cb6791d9d0f8c8b5c01ce4e9d871b5'}
+  - {seq: 2, role: markers, filename: assets/KR3ek028_002.markers.yaml, hash: 'sha256:a9beacd707d7cc13e35846c1ac71ca9a6ae1dc18222e582ff354e963bf179dc0'}
+  - {seq: 3, role: markers, filename: assets/KR3ek028_003.markers.yaml, hash: 'sha256:da3290f562b9df00b55de51a4b7e4a35dbab75db80c69d6d819ae6477fceff52'}
+  - {seq: 4, role: markers, filename: assets/KR3ek028_004.markers.yaml, hash: 'sha256:2a5f555dd893e3ad04e3b82ed1be8a6fcda6ee495203e945f1a1f1928ac24b55'}
+  - {seq: 5, role: markers, filename: assets/KR3ek028_005.markers.yaml, hash: 'sha256:787168504786efad474b5ff997b50ed578443d5124d8b6cc076aece67d02d20a'}
+  - {seq: 6, role: markers, filename: assets/KR3ek028_006.markers.yaml, hash: 'sha256:fcfe7b66d0b84605a86632427288dbbb6eed0032f70120ca11e722175940ce18'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek028_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 485
+  label: 例言
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 16710
+  label: 卷之一外科圖形
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d2
+    span:
+    - body
+    - 7
+    - 2620
+  label: 脈證
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d2d2
+    span:
+    - body
+    - 9
+    - 227
+  label: 脈訣總括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d2d3
+    span:
+    - body
+    - 227
+    - 2620
+  label: 脈訣註解
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d3
+    span:
+    - body
+    - 2620
+    - 5082
+  label: 癰疽辨論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d4
+    span:
+    - body
+    - 5082
+    - 6202
+  label: 癰疽治法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d4d2
+    span:
+    - body
+    - 5086
+    - 6202
+  label: 總括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d5
+    span:
+    - body
+    - 6202
+    - 7596
+  label: 灸法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d6
+    span:
+    - body
+    - 7596
+    - 7756
+  label: 砭法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d7
+    span:
+    - body
+    - 7756
+    - 10635
+  label: 針法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d7d2
+    span:
+    - body
+    - 7759
+    - 10635
+  label: 針法總括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d8
+    span:
+    - body
+    - 10635
+    - 10884
+  label: 照法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d8d2
+    span:
+    - body
+    - 10638
+    - 10884
+  label: 神燈照法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d9
+    span:
+    - body
+    - 10884
+    - 11122
+  label: 烘法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d10
+    span:
+    - body
+    - 11122
+    - 11472
+  label: 拔法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d11
+    span:
+    - body
+    - 11472
+    - 11598
+  label: 蒸法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d12
+    span:
+    - body
+    - 11598
+    - 12525
+  label: 烙法門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d13
+    span:
+    - body
+    - 12525
+    - 13223
+  label: 穴道門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d13d2
+    span:
+    - body
+    - 12528
+    - 13223
+  label: 總括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d14
+    span:
+    - body
+    - 13223
+    - 15117
+  label: 骨度門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3d15
+    span:
+    - body
+    - 15117
+    - 16710
+  label: 藏府門
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek028_jc_001-d3.d15d2
+    span:
+    - body
+    - 15120
+    - 16710
+  label: 藏府圖考
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 20810
+  label: 卷之二外科病症
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d4
+    span:
+    - body
+    - 23
+    - 1511
+  label: 頭部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d5
+    span:
+    - body
+    - 1511
+    - 2514
+  label: 腦後部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4.d5d2
+    span:
+    - body
+    - 1514
+    - 2514
+  label: 玉枕疽
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d6
+    span:
+    - body
+    - 2514
+    - 4280
+  label: 面部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d7
+    span:
+    - body
+    - 4280
+    - 5616
+  label: 目部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d8
+    span:
+    - body
+    - 5616
+    - 6716
+  label: 耳部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d9
+    span:
+    - body
+    - 6716
+    - 7472
+  label: 鼻部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d10
+    span:
+    - body
+    - 7472
+    - 8347
+  label: 唇部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d11
+    span:
+    - body
+    - 8347
+    - 10746
+  label: 齒部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d12
+    span:
+    - body
+    - 10746
+    - 11590
+  label: 口部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d13
+    span:
+    - body
+    - 11590
+    - 13175
+  label: 舌部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d14
+    span:
+    - body
+    - 13175
+    - 15929
+  label: 喉部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d15
+    span:
+    - body
+    - 15929
+    - 17076
+  label: 頸項部
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d16
+    span:
+    - body
+    - 17076
+    - 19264
+  label: 瘰癧門
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek028_jc_002-d4d17
+    span:
+    - body
+    - 19264
+    - 20810
+  label: 內癰門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 23981
+  label: 卷之三外科病症
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d2
+    span:
+    - body
+    - 7
+    - 958
+  label: 胸部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5.d2d2
+    span:
+    - body
+    - 9
+    - 958
+  label: 治法總括
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d3
+    span:
+    - body
+    - 958
+    - 2859
+  label: 乳部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d4
+    span:
+    - body
+    - 2859
+    - 4446
+  label: 腹部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d5
+    span:
+    - body
+    - 4446
+    - 4938
+  label: 腋部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d6
+    span:
+    - body
+    - 4938
+    - 5492
+  label: 脅部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d7
+    span:
+    - body
+    - 5492
+    - 7308
+  label: 背部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d8
+    span:
+    - body
+    - 7308
+    - 7762
+  label: 腰部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d9
+    span:
+    - body
+    - 7762
+    - 9731
+  label: 下陰部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d10
+    span:
+    - body
+    - 9731
+    - 10676
+  label: 婦人陰瘡
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d11
+    span:
+    - body
+    - 10676
+    - 12473
+  label: 後臀部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d12
+    span:
+    - body
+    - 12473
+    - 13028
+  label: 肩部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d13
+    span:
+    - body
+    - 13028
+    - 13616
+  label: 臑肘部自肩至肘曰臑
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d14
+    span:
+    - body
+    - 13616
+    - 14459
+  label: 臂腕部自肘至腕曰臂
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d15
+    span:
+    - body
+    - 14459
+    - 16027
+  label: 手部統背掌十指
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d16
+    span:
+    - body
+    - 16027
+    - 18317
+  label: 股部俗名大腿
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d17
+    span:
+    - body
+    - 18317
+    - 19484
+  label: 膝部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d18
+    span:
+    - body
+    - 19484
+    - 20984
+  label: 脛部俗名小腿
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d19
+    span:
+    - body
+    - 20984
+    - 21380
+  label: 踝部
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek028_jc_003-d5d20
+    span:
+    - body
+    - 21380
+    - 23981
+  label: 足部統足跗跟踵十趾
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 19674
+  label: 卷之四發無定處
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6d4
+    span:
+    - body
+    - 19
+    - 2518
+  label: 疔瘡門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6.d4d2
+    span:
+    - body
+    - 22
+    - 2518
+  label: 疔證總括
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6d5
+    span:
+    - body
+    - 2518
+    - 11400
+  label: 雜證門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6.d5d2
+    span:
+    - body
+    - 2521
+    - 3102
+  label: 流注總括
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6.d5d3
+    span:
+    - body
+    - 3102
+    - 11400
+  label: 癭瘤總括
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6d6
+    span:
+    - body
+    - 11400
+    - 17322
+  label: 損傷門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6.d6d70
+    span:
+    - body
+    - 13997
+    - 17322
+  label: 外治總括
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6d7
+    span:
+    - body
+    - 17322
+    - 19459
+  label: 嬰兒外科
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ek028_jc_004-d6d8
+    span:
+    - body
+    - 19459
+    - 19674
+  label: 外科醫方便考
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7.h1s1
+    span:
+    - body
+    - 0
+    - 21448
+  label: 卷之五腫瘍初起
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d4
+    span:
+    - body
+    - 21
+    - 591
+  label: 天字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d5
+    span:
+    - body
+    - 591
+    - 1185
+  label: 地字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d6
+    span:
+    - body
+    - 1185
+    - 1774
+  label: 元字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d7
+    span:
+    - body
+    - 1774
+    - 2384
+  label: 黃字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d8
+    span:
+    - body
+    - 2384
+    - 2967
+  label: 宇字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d9
+    span:
+    - body
+    - 2967
+    - 3468
+  label: 宙字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d10
+    span:
+    - body
+    - 3468
+    - 4002
+  label: 洪字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d11
+    span:
+    - body
+    - 4002
+    - 4568
+  label: 荒字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d12
+    span:
+    - body
+    - 4568
+    - 5083
+  label: 日字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d13
+    span:
+    - body
+    - 5083
+    - 5641
+  label: 月字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d14
+    span:
+    - body
+    - 5641
+    - 6155
+  label: 盈字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d15
+    span:
+    - body
+    - 6155
+    - 6796
+  label: 昃字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d16
+    span:
+    - body
+    - 6796
+    - 7390
+  label: 辰字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d17
+    span:
+    - body
+    - 7390
+    - 7982
+  label: 宿字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d18
+    span:
+    - body
+    - 7982
+    - 8351
+  label: 列字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d19
+    span:
+    - body
+    - 8351
+    - 9250
+  label: 張字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d20
+    span:
+    - body
+    - 9250
+    - 9639
+  label: 寒字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d21
+    span:
+    - body
+    - 9639
+    - 10730
+  label: 來字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7.d21d44
+    span:
+    - body
+    - 10094
+    - 10730
+  label: 暑字號
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d22
+    span:
+    - body
+    - 10730
+    - 11325
+  label: 往字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d23
+    span:
+    - body
+    - 11325
+    - 11838
+  label: 秋字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d24
+    span:
+    - body
+    - 11838
+    - 12402
+  label: 收字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d25
+    span:
+    - body
+    - 12402
+    - 12952
+  label: 冬字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d26
+    span:
+    - body
+    - 12952
+    - 13514
+  label: 藏字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d27
+    span:
+    - body
+    - 13514
+    - 14073
+  label: 潤字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d28
+    span:
+    - body
+    - 14073
+    - 14644
+  label: 餘字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d29
+    span:
+    - body
+    - 14644
+    - 15194
+  label: 成字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d30
+    span:
+    - body
+    - 15194
+    - 15780
+  label: 歲字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d31
+    span:
+    - body
+    - 15780
+    - 16373
+  label: 律字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d32
+    span:
+    - body
+    - 16373
+    - 17000
+  label: 呂字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d33
+    span:
+    - body
+    - 17000
+    - 17530
+  label: 調字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d34
+    span:
+    - body
+    - 17530
+    - 18080
+  label: 陽字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d35
+    span:
+    - body
+    - 18080
+    - 18672
+  label: 云字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d36
+    span:
+    - body
+    - 18672
+    - 19241
+  label: 騰字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d37
+    span:
+    - body
+    - 19241
+    - 19823
+  label: 致字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d38
+    span:
+    - body
+    - 19823
+    - 20378
+  label: 雨字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d39
+    span:
+    - body
+    - 20378
+    - 20958
+  label: 露字號
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ek028_jc_005-d7d40
+    span:
+    - body
+    - 20958
+    - 21448
+  label: 結字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.h1s1
+    span:
+    - body
+    - 0
+    - 23027
+  label: 卷之六腫瘍
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8d6
+    span:
+    - body
+    - 73
+    - 2192
+  label: 腫瘍門托裡匯方自為字號金字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d6d2
+    span:
+    - body
+    - 87
+    - 650
+  label: 為字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d6d3
+    span:
+    - body
+    - 650
+    - 1220
+  label: 霜字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d6d4
+    span:
+    - body
+    - 1220
+    - 2192
+  label: 金字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8d7
+    span:
+    - body
+    - 2192
+    - 2737
+  label: 潰瘍門補養匯方自生字號昆字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d7d2
+    span:
+    - body
+    - 2206
+    - 2737
+  label: 生字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8d8
+    span:
+    - body
+    - 2737
+    - 6018
+  label: 麗字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d8d54
+    span:
+    - body
+    - 3264
+    - 3791
+  label: 水字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d8d55
+    span:
+    - body
+    - 3791
+    - 4386
+  label: 玉字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d8d56
+    span:
+    - body
+    - 4386
+    - 4976
+  label: 出字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d8d57
+    span:
+    - body
+    - 4976
+    - 6018
+  label: 昆字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8d9
+    span:
+    - body
+    - 6018
+    - 7387
+  label: 腫瘍潰瘍洗滌匯方自岡字號劍字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d9d2
+    span:
+    - body
+    - 6033
+    - 6601
+  label: 岡字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d9d3
+    span:
+    - body
+    - 6601
+    - 7387
+  label: 劍字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8d10
+    span:
+    - body
+    - 7387
+    - 20770
+  label: 腫瘍潰瘍敷貼匯方自號字號河字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d2
+    span:
+    - body
+    - 7402
+    - 7967
+  label: 號字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d3
+    span:
+    - body
+    - 7967
+    - 8573
+  label: 巨字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d4
+    span:
+    - body
+    - 8573
+    - 9182
+  label: 闕字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d5
+    span:
+    - body
+    - 9182
+    - 9756
+  label: 珠字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d6
+    span:
+    - body
+    - 9756
+    - 10257
+  label: 稱字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d7
+    span:
+    - body
+    - 10257
+    - 10793
+  label: 夜字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d8
+    span:
+    - body
+    - 10793
+    - 11354
+  label: 光字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d9
+    span:
+    - body
+    - 11354
+    - 11910
+  label: 果字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d10
+    span:
+    - body
+    - 11910
+    - 12476
+  label: 珍字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d11
+    span:
+    - body
+    - 12476
+    - 13056
+  label: 李字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d12
+    span:
+    - body
+    - 13056
+    - 13591
+  label: 奈字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d13
+    span:
+    - body
+    - 13591
+    - 14178
+  label: 菜字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d14
+    span:
+    - body
+    - 14178
+    - 14744
+  label: 重字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d15
+    span:
+    - body
+    - 14744
+    - 15334
+  label: 芥字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d16
+    span:
+    - body
+    - 15334
+    - 15883
+  label: 姜字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d17
+    span:
+    - body
+    - 15883
+    - 16410
+  label: 海字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d18
+    span:
+    - body
+    - 16410
+    - 16963
+  label: 咸字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d19
+    span:
+    - body
+    - 16963
+    - 17245
+  label: 河字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d20
+    span:
+    - body
+    - 17245
+    - 18057
+  label: 麻藥總方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d21
+    span:
+    - body
+    - 18057
+    - 18069
+  label: 應用膏藥方自淡字號羽字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d22
+    span:
+    - body
+    - 18069
+    - 18634
+  label: 淡字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d23
+    span:
+    - body
+    - 18634
+    - 19533
+  label: 鱗字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d24
+    span:
+    - body
+    - 19533
+    - 20127
+  label: 潛字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d10d25
+    span:
+    - body
+    - 20127
+    - 20770
+  label: 羽字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8d11
+    span:
+    - body
+    - 20770
+    - 23027
+  label: 去腐靈丹生肌方自翔字號師字號
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d11d2
+    span:
+    - body
+    - 20784
+    - 21370
+  label: 翔字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d11d3
+    span:
+    - body
+    - 21370
+    - 22168
+  label: 龍字號
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ek028_jc_006-d8.d11d4
+    span:
+    - body
+    - 22168
+    - 23027
+  label: 師字號
+  type: section
+  level: 3
+hash: sha256:9ceb6db4b163d33c85621b50274691e2b1f300ea313d3e84e5d4e60d1ba3eaa5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
